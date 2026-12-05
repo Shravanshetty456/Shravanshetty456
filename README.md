@@ -85,8 +85,7 @@
 
 ## 🏆 Achievements
 
-- 🥇 **1st Rank** – Kovaan OS DSA Challenge.
-- 🏆 **Winner** – Smart India Hackathon Internal Hackathon.
+- 🥇 **1st Rank** – Kovaan OS DSA Challenge. 
 - 🎯 **98.9 Percentile** – JEE Main.
 - 💡 **100+ Problems** – LeetCode.
 - 💡 **55+ Problems** – GeeksforGeeks.
