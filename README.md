@@ -29,7 +29,7 @@
 
 **Frontend & Backend Development**
 
-![Skills](https://skillicons.dev/icons?i=,nodejs,express,django,html,css,tailwind,flutter,vite)
+![Skills](https://skillicons.dev/icons?i=nodejs,express,django,html,css,tailwind,flutter,vite)
 
 **Databases & ORM**
 
@@ -42,7 +42,7 @@
 
 **Machine Learning & Data Science**
 
-![ML and Data Science Skills](https://skillicons.dev/icons?i=numpy,pandas,matplotlib,sklearn,keras,pytorch&perline=6)
+![ML and Data Science Skills](https://skillicons.dev/icons?i=numpy,pandas,matplotlib,numpy,sklearn,keras,pytorch&perline=6)
 
 **Core Computer Science**
 
