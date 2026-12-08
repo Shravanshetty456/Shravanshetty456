@@ -29,7 +29,7 @@
 
 **Frontend & Backend Development**
 
-![Skills](https://skillicons.dev/icons?i=react,nodejs,express,django,html,css,tailwind,flutter,vite)
+![Skills](https://skillicons.dev/icons?i=,nodejs,express,django,html,css,tailwind,flutter,vite)
 
 **Databases & ORM**
 
@@ -39,9 +39,10 @@
 
 ![Skills](https://skillicons.dev/icons?i=git,github,linux,docker,androidstudio,bun)
 
+
 **Machine Learning & Data Science**
 
-`NumPy` · `Pandas` · `Matplotlib` · `Seaborn` · `Scikit-Learn` · `Keras` · `PyTorch`
+![ML and Data Science Skills](https://skillicons.dev/icons?i=numpy,pandas,matplotlib,sklearn,keras,pytorch&perline=6)
 
 **Core Computer Science**
 
