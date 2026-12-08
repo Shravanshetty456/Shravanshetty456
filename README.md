@@ -1,10 +1,11 @@
-\<!-- HEADER -->
+# 👋 Hi, I'm Shravan Shetty
 
-\<h1 align="center">Hi 👋, I'm Shravan Shetty\</h1> \<h3 align="center">Computer Science & Engineering Student | NIT Andhra Pradesh\</h3>
+### Computer Science & Engineering Student | NIT Andhra Pradesh
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Machine+Learning+Enthusiast;DSA+Problem+Solver;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Full+Stack+Developer;Machine+Learning+Enthusiast;DSA+Problem+Solver;Always+Learning+and+Building)" alt="Typing SVG" /> \</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Machine+Learning+Enthusiast;DSA+Problem+Solver;Always+Learning+and+Building)
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Shravanshetty456&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Shravanshetty456\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/Shravanshetty456?label=Followers&style=social](https://img.shields.io/github/followers/Shravanshetty456?label=Followers\&style=social)" alt="GitHub Followers" /> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=Shravanshetty456&label=Profile%20Views&color=0e75b6&style=flat)
+![Followers](https://img.shields.io/github/followers/Shravanshetty456?label=Followers&style=social)
 
 ---
 
@@ -24,27 +25,19 @@
 
 **Programming Languages**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,ts](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts)" />
-\</p>
+![Skills](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts)
 
 **Frontend & Backend Development**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,express,django,html,css,tailwind,flutter,vite](https://skillicons.dev/icons?i=react,nodejs,express,django,html,css,tailwind,flutter,vite)" />
-\</p>
+![Skills](https://skillicons.dev/icons?i=react,nodejs,express,django,html,css,tailwind,flutter,vite)
 
 **Databases & ORM**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma)" />
-\</p>
+![Skills](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma)
 
 **Tools & Platforms**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,docker,androidstudio,bun](https://skillicons.dev/icons?i=git,github,linux,docker,androidstudio,bun)" />
-\</p>
+![Skills](https://skillicons.dev/icons?i=git,github,linux,docker,androidstudio,bun)
 
 **Machine Learning & Data Science**
 
@@ -103,48 +96,31 @@
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Shravanshetty456&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Shravanshetty456\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shravanshetty456&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shravanshetty456\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shravanshetty456&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com/?user=Shravanshetty456&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=Shravanshetty456\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com/?user=Shravanshetty456&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shravanshetty456&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🏅 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Shravanshetty456&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Shravanshetty456\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
-\</p>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Shravanshetty456&theme=tokyonight&no-frame=true&row=2&column=3)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Shravanshetty456](https://github.com/Shravanshetty456)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/shravan-shetty-0a204925b/](https://www.linkedin.com/in/shravan-shetty-0a204925b/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/alwayshravanshetty/](https://www.instagram.com/alwayshravanshetty/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:shravan456shetty\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravanshetty456)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravan-shetty-0a204925b/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alwayshravanshetty/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravan456shetty@gmail.com)
 
-\<p align="center">📍 Mumbai, Maharashtra, India\</p>
+📍 Mumbai, Maharashtra, India
 
 ---
 
-\<p align="center">
-&#x20; \<b>💻 Code. Learn. Build. Repeat.\</b>
-&#x20; \<br/>
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+### 💻 Code. Learn. Build. Repeat.
+
+⭐ Thanks for visiting my profile!
