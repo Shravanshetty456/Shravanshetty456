@@ -84,7 +84,7 @@
 - 🎯 **98.9 Percentile** – JEE Main.
 - 💡 **150+ Problems** – LeetCode.
 - 💡 **55+ Problems** – GeeksforGeeks.
-- 🥇 **Winner** – Smart India Hackathon Internal Hackathon.
+
 
 ---
 
