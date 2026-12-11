@@ -14,9 +14,6 @@
 - 🎓 Pursuing B.Tech in Computer Science and Engineering at **NIT Andhra Pradesh**.
 - 💻 Interested in Full Stack Development and Software Engineering.
 - 🤖 Exploring Machine Learning and Data Science.
-- 🧠 Solved **150+ problems on LeetCode**.
-- 🏆 **1st Rank** in Kovaan OS DSA Challenge.
-- 🥇 Winner of Smart India Hackathon Internal Hackathon.
 - 🌱 Continuously learning and building practical projects.
 
 ---
