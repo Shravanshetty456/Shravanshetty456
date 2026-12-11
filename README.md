@@ -78,20 +78,6 @@
 
 ---
 
-## 🏆 Achievements
-
-- 🥇 **1st Rank** – Kovaan OS DSA Challenge.
-- 🎯 **98.9 Percentile** – JEE Main.
-- 💡 **150+ Problems** – LeetCode.
-- 💡 **55+ Problems** – GeeksforGeeks.
-
-
----
-
-## 📜 Certifications
-
-- NPTEL – Joy of Computing using Python.
-- NPTEL – Human-Computer Interaction (HCI).
 
 ---
 
@@ -105,11 +91,6 @@
 
 ---
 
-## 🏅 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Shravanshetty456&theme=tokyonight&no-frame=true&row=2&column=3)
-
----
 
 ## 🤝 Connect With Me
 
