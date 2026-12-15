@@ -44,10 +44,16 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 
 ### Machine Learning & Data Science
 
-![ML](https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow,keras)
+<div align="center">
 
-<a href="https://jupyter.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter"/></a>
-<a href="https://matplotlib.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib"/></a>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="Scikit-learn"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="40" height="40" alt="Keras"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib"/>
+</div>
 
 ### Tools & Platforms
 
@@ -147,4 +153,15 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 
 ⭐ Thanks for visiting my profile!
 
+</div>
+
+</div>
+
+<br><br>
+
+<div>
+    <div align="center">
+        <a href="https://www.google.com/search?q=How+to+make+my+Internet+Connection+faster+%3F" target="_blank"><img src="https://cdn.mrayush.me/img/Github-Readme/GitHub.gif" title="Loading..." height="100"/></a>
+        <p>Loading...</p>
+    </div>
 </div>
