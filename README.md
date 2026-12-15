@@ -102,15 +102,19 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shravanshetty456&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=Shravanshetty456&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=Shravanshetty456&theme=tokyonight&hide_border=true" />
+<br><br>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shravanshetty456&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img src="https://streak-stats.demolab.com/?user=Shravanshetty456&theme=tokyonight&hide_border=true" />
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shravanshetty456&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
 
----
+
 
 ## 📈 Contribution Graph
 
