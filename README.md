@@ -8,30 +8,30 @@
   </a>
 </div>
 
+
 <div align="center">
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="linkedin logo" />
+  <a href="https://www.linkedin.com/in/shravan-shetty-0a204925b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Shravanshetty456" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="github logo" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/static/v1?message=CSE%20Student%20%40%20NIT%20AP&label=&color=2563EB&logo=graduation-cap&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="student" />
+  <a href="https://www.instagram.com/alwayshravanshetty/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram"/>
+  </a>
+  <a href="mailto:shravan456shetty@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail"/>
+  </a>
 </div>
 
 <br>
 
 
----
+
+<br>
 
 
-## ⏱️ WakaTime Coding Activity
 
-<div align="center">
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-</div>
 
 ---
 
@@ -170,20 +170,7 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 
 ---
 
-## 🤝 Connect With Me
 
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shravanshetty456)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravan-shetty-0a204925b/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alwayshravanshetty/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shravan456shetty@gmail.com)
-
-📍 India
-
-</div>
-
----
 
 <div align="center">
 
@@ -205,5 +192,5 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0077B5,50:2563EB,100:1E40AF&text=Thanks%20for%20scrolling%20%F0%9F%91%8B&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0077B5,50:2563EB,100:1E40AF&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%" />
 </div>
