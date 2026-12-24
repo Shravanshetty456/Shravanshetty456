@@ -137,14 +137,14 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shravanshetty456/Shravanshetty456/output/pacman-contribution-graph.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shravanshetty456/Shravanshetty456/output/pacman-contribution-graph.svg">
-    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/Shravanshetty456/Shravanshetty456/output/pacman-contribution-graph.svg">
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/Shravanshetty456/Shravanshetty456/output/pacman-contribution-graph-dark.svg"
+    alt="Pacman Contribution Graph"
+  />
 </div>
 
-<br>
+
+</div>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Shravanshetty456&style=plastic&color=2563EB&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -154,12 +154,6 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 </div>
 
 <br>
-
-
-
-[![Shravan's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Shravanshetty456&theme=tokyo-night&hide_border=true)](https://github.com/Shravanshetty456)
-
-</div>
 
 ---
 
