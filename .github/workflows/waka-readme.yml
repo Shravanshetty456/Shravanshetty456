@@ -1,4 +1,3 @@
-
 name: Waka Readme
 
 on:
@@ -8,7 +7,6 @@ on:
 
 jobs:
   update-readme:
-    name: Update WakaTime Stats
     runs-on: ubuntu-latest
     steps:
       - uses: athul/waka-readme@master
