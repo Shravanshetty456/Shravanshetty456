@@ -58,7 +58,7 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 
 ### Frontend & Backend Development
 
-![Development](https://skillicons.dev/icons?i=html,css,react,nodejs,express,django,fastapi,tailwind,flutter,vite)
+![Development](https://skillicons.dev/icons?i=html,css,react,nodejs,express,django,fastapi,tailwind,flutter)
 
 ### Databases & ORM
 
