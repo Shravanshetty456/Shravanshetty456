@@ -62,7 +62,7 @@ I'm a Computer Science and Engineering student at **NIT Andhra Pradesh**, passio
 
 ### Databases & ORM
 
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite)
 
 ### Machine Learning & Data Science
 
